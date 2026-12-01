@@ -49,7 +49,14 @@ activity3
 3. Identified the main GameObjects and Components.
 4. Created a game system diagram for the final project.
 5. Planned the obstacle, collection and timer systems.
-  
+
+### W10
+1. activity
+https://docs.google.com/drawings/d/1-2IHIaQdiXLRiDRT_hTV2GmxWNk5YMZFsmzGb04frVw/edit
+
+2.activity 
+Started organizing collectable objects into rarity categories and preparing the game for Milestone 2 feature implementation.
+
 #
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
 - Low-poly environment: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153 

@@ -54,7 +54,7 @@ activity3
 1. activity
 https://docs.google.com/drawings/d/1-2IHIaQdiXLRiDRT_hTV2GmxWNk5YMZFsmzGb04frVw/edit
 
-2.activity 
+2. activity 
 Started organizing collectable objects into rarity categories and preparing the game for Milestone 2 feature implementation.
 
 #
